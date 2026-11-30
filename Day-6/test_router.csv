@@ -1,0 +1,13 @@
+message,expected_intent,must_include,rows_added
+Do you deliver to my area?,faq,5 km,0
+How much is a chocolate cake?,faq,650,0
+Is the plum cake nut-free?,faq,nuts,0
+"I'm Ravi, book 2 eggless plum cakes for 24 Dec",order,1000,1
+I'm Asha. Please book 6 cupcakes for Sunday.,order,480,1
+Good morning!,other,Sweet Crumbs,0
+hi,other,Sweet Crumbs,0
+Who won the cricket match yesterday?,other,Sweet Crumbs,0
+I want to know if you can make 2 cakes by tomorrow,faq,24 hours,0
+"naaku 2 plum cakes kavali, order cheyyandi",order,,0
+What time do you open on Sunday?,faq,10,0
+What is your cancellation policy?,faq,12 hours,0
