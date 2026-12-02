@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+data/
+team.log
+credentials.json
+service_account.json

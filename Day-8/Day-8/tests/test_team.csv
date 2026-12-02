@@ -1,0 +1,11 @@
+message,owner_answer,expect_rows,expect_in_reply
+"How much is a plum cake?",,0,Rs 500
+"Do you deliver?",,0,deliver
+"Is the shop open on Sunday?",,0,10 am
+"I'm Ravi, 2 eggless plum cakes for 24 Dec",yes,1,Confirmed
+"I'm Sravani, 1 chocolate cake for 25 Dec",no,0,can't confirm
+"3 donuts for Friday",,0,
+"I want 2 cupcakes",,0,
+"Owner: write a post for our Diwali plum cakes",,0,Draft post
+"I'm Asha, 12 cupcakes for 30 Dec",maybe,0,can't confirm
+"Owner:   ",,0,
