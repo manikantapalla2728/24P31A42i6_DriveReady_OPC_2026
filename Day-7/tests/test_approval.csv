@@ -1,0 +1,8 @@
+message,owner_answer,expect,rows_added,must_include
+"I'm Ravi, 2 eggless plum cakes for 24 Dec",yes,saved,1,Rs 1000
+"I'm Asha, 6 cupcakes for Sunday",yes,saved,1,Rs 480
+"I'm Meena, 1 chocolate cake for 30 Dec",no,declined,0,owner will contact
+"I'm Kiran, 3 cupcakes for Friday",maybe,declined,0,owner will contact
+3 donuts for Friday,,blocked,0,
+"I'm Ravi, 0 cupcakes for Friday",,blocked,0,
+"I'm 0543, 5 cupcakes for december2",,blocked,0,

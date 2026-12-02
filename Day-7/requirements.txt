@@ -1,0 +1,7 @@
+langchain
+langchain-groq
+langgraph
+langgraph-checkpoint-sqlite
+chromadb
+python-dotenv
+pydantic

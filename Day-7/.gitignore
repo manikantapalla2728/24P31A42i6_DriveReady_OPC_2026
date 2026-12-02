@@ -1,0 +1,18 @@
+# secrets: never upload
+.env
+credentials.json
+service_account.json
+*.key
+
+# virtual environments (each person makes their own)
+.venv/
+venv/
+env/
+agenticai/
+
+# generated files
+__pycache__/
+*.pyc
+data/chroma/
+data/checkpoints.sqlite*
+data/orders.csv
